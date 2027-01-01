@@ -154,4 +154,13 @@ namespace NBody.Statements
 #check @NBody.no_computable_modulus_for_noncomputable_limit
 #check @NBody.five_vs_six_body_witnesses_Q
 
+-- Paper 11, Theorems 1–2: Unconditional Power-Law 4-Body Completeness Exponents & Strong-Force Barrier
+#check @NBody.planar_exponent_match
+#check @NBody.spatial_exponent_match
+#check @NBody.planar_theta2_pos
+#check @NBody.spatial_theta3_pos
+#check @NBody.scale_separation_bounds
+#check @NBody.strong_force_lagrange_jacobi_bound
+#check @NBody.newtonian_and_powerlaw_exponents_Q
+
 end NBody.Statements

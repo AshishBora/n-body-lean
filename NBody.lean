@@ -21,3 +21,4 @@ import NBody.PowerLawFlux
 import NBody.OpenSetFluxBarrier
 import NBody.BoundaryLogFlux
 import NBody.FiveBodyComputation
+import NBody.PowerLawCompleteness
