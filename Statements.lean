@@ -124,4 +124,19 @@ namespace NBody.Statements
 #check @NBody.kepler_energy_gap_identity
 #check @NBody.kepler_energy_noise_depth_limit
 
+-- Paper 8, Theorems 1–3: General 1/r^α Phase-Volume Transfer-Flux Thresholds & Critical Exponents
+#check @NBody.action_flux_gap_invariant
+#check @NBody.newtonian_flux_table_exact
+#check @NBody.explosion_iff_gt_alphaExpl
+#check @NBody.critical_explosion_exponents_Q
+#check @NBody.generalized_cutoff_powers_Q
+
+-- Paper 9, Theorems 1–3: Aiming-Window Open-Set Obstruction & Flux-Summability Dichotomy
+#check @NBody.dense_normal_forbids_open_explosion
+#check @NBody.aiming_window_shrinks_below_ball
+#check @NBody.flux_conservation_loss
+#check @NBody.geometric_half_sum_Q
+#check @NBody.geometric_loss_positive_survival
+#check @NBody.subcritical_flux_below_any_threshold
+
 end NBody.Statements

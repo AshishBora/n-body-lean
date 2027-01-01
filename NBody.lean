@@ -17,3 +17,5 @@ import NBody.RobustUnboundedMinsky
 import NBody.ShiftOracleBarrier
 import NBody.ConvexUniqueness
 import NBody.AnalyticKeplerBarrier
+import NBody.PowerLawFlux
+import NBody.OpenSetFluxBarrier
