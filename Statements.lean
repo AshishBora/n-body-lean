@@ -64,4 +64,21 @@ namespace NBody.Statements
 #check @NBody.rhombus_vortex_exact_match
 #check @NBody.rhombus_outside_window_signs
 
+-- Paper 3, Theorem 1: Variable-Step Discrete Gronwall & Integrated-Action PSPACE Collapse
+#check @NBody.variable_step_gronwall
+#check @NBody.integrated_action_pspace_bits
+
+-- Paper 3, Theorem 2: Nonlinear Variational Cocycle Duhamel Bootstrap & PSPACE Precision Collapse
+#check @NBody.cocycle_duhamel_bootstrap
+#check @NBody.cocycle_pspace_bits
+
+-- Paper 3, Theorem 3: Exact Newtonian Force-Difference Identity & Separation-Tube Lipschitz Bound
+#check @NBody.inverse_square_diff_identity
+#check @NBody.separation_tube_lipschitz
+
+-- Paper 3, Theorem 4: 2-Body Linear Drift vs. 3-Body Hyperbolic EXPSPACE Precision Barrier
+#check @NBody.kepler_linear_phase_drift
+#check @NBody.hyperbolic_cocycle_exp_lower_bound
+#check @NBody.hyperbolic_precision_expspace_barrier
+
 end NBody.Statements
