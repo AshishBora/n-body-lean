@@ -251,8 +251,8 @@ theorem spatial_exponent_match {a : α} (ha : a ≠ 0) :
     rw [CommRing.right_distrib, hA, hB]
     have hfactor : -c2 α * (c2 α * c4 α - c4 α * a) + c2 α * (c3 α * a * (c2 α - a)) =
                    -c2 α * ((c2 α * c4 α - c4 α * a) - c3 α * a * (c2 α - a)) := by
-      rw [CommRing.mul_sub (-c2 α), CommRing.neg_mul, CommRing.neg_mul, CommRing.sub_eq_add_neg,
-          CommRing.neg_neg]
+      rw [CommRing.mul_sub (-c2 α) (c2 α * c4 α - c4 α * a), CommRing.neg_mul, CommRing.neg_mul,
+          CommRing.sub_eq_add_neg (-(c2 α * (c2 α * c4 α - c4 α * a))), CommRing.neg_neg]
     rw [hfactor]
     apply congrArg (-c2 α * ·)
     rw [CommRing.sub_mul, CommRing.mul_sub, CommRing.mul_sub, CommRing.mul_sub]
@@ -374,16 +374,18 @@ theorem scale_separation_bounds {a : α} (ha : 0 < a) (ha2 : a < c2 α) :
     have hsub := mul_pos_pc (sub_pos_pc hlt) (inv_pos_pc h6a)
     rw [CommRing.sub_mul, OrderedField.mul_inv_cancel h6ane, ← OrderedField.div_eq_mul_inv] at hsub
     have hadd := OrderedCommRing.add_lt_add_right hsub (rho2 a)
-    rw [CommRing.zero_add, CommRing.sub_eq_add_neg 1, CommRing.add_assoc,
-        CommRing.neg_add, CommRing.add_zero] at hadd
+    rw [CommRing.zero_add, CommRing.sub_eq_add_neg 1, CommRing.add_assoc] at hadd
+    change rho2 a < 1 + (-rho2 a + rho2 a) at hadd
+    rw [CommRing.neg_add, CommRing.add_zero] at hadd
     exact hadd
   · have hlt : c2 α - a < c4 α :=
       OrderedCommRing.lt_of_le_of_lt (OrderedCommRing.le_of_lt h2ma_lt_2) h24
     have hsub := mul_pos_pc (sub_pos_pc hlt) (inv_pos_pc zero_lt_c4)
     rw [CommRing.sub_mul, OrderedField.mul_inv_cancel h4ne, ← OrderedField.div_eq_mul_inv] at hsub
     have hadd := OrderedCommRing.add_lt_add_right hsub (rho3 a)
-    rw [CommRing.zero_add, CommRing.sub_eq_add_neg 1, CommRing.add_assoc,
-        CommRing.neg_add, CommRing.add_zero] at hadd
+    rw [CommRing.zero_add, CommRing.sub_eq_add_neg 1, CommRing.add_assoc] at hadd
+    change rho3 a < 1 + (-rho3 a + rho3 a) at hadd
+    rw [CommRing.neg_add, CommRing.add_zero] at hadd
     exact hadd
 
 /-- **Theorem 2 (Strong-Force Lagrange-Jacobi Upper Bound for `α ≥ 2`, All `N ≥ 2`):**
