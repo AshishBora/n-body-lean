@@ -169,7 +169,7 @@ theorem strong_middle_flux_exponent_identity (a : α) :
     rw [← h12, CommRing.right_distrib, CommRing.neg_add_rev, CommRing.neg_mul]
     have h1 : -(c5 α * (c2 α * a⁻¹)) = -(c5 α * c2 α * a⁻¹) := by
       apply congrArg Neg.neg; ac_rfl
-    rw [h1]; ac_rfl
+    rw [h1]
   calc -c5 α * (c2 α * a⁻¹) + c5 α + -(c2 α * a⁻¹)
       = (-c5 α * (c2 α * a⁻¹) + -(c2 α * a⁻¹)) + c5 α := by ac_rfl
     _ = -(c12 α * a⁻¹) + c5 α := by rw [hsum]
@@ -212,7 +212,7 @@ theorem weak_regime_summability {a : α} (ha : 0 < a) (h34 : c3 α < c4 α * a) 
       unfold c4 c3 c2
       rw [CommRing.left_distrib, CommRing.right_distrib, CommRing.right_distrib,
           CommRing.left_distrib, CommRing.left_distrib, CommRing.right_distrib,
-          CommRing.mul_one, CommRing.one_mul]
+          CommRing.mul_one, CommRing.mul_one, CommRing.mul_one]
       ac_rfl
     have h12_eq : c4 α * c3 α = c2 α + c3 α + c3 α + c4 α := by
       unfold c4 c3 c2
