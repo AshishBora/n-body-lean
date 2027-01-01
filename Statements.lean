@@ -163,4 +163,12 @@ namespace NBody.Statements
 #check @NBody.strong_force_lagrange_jacobi_bound
 #check @NBody.newtonian_and_powerlaw_exponents_Q
 
+-- Paper 12, Theorems 1–2: Spatial Power-Law 4-Body Superhyperbolic Exclusion & Normal Asymptotics
+#check @NBody.similarity_flux_conversion_identity
+#check @NBody.weak_middle_flux_exponent_identity
+#check @NBody.strong_middle_flux_exponent_identity
+#check @NBody.weak_regime_summability
+#check @NBody.strong_regime_and_binary_integrability
+#check @NBody.superhyperbolic_exponents_Q
+
 end NBody.Statements
