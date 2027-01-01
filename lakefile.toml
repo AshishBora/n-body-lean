@@ -1,0 +1,9 @@
+name = "n-body-lean"
+version = "0.1.0"
+defaultTargets = ["NBody", "Statements"]
+
+[[lean_lib]]
+name = "NBody"
+
+[[lean_lib]]
+name = "Statements"
