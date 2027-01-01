@@ -389,19 +389,20 @@ theorem scale_separation_bounds {a : α} (ha : 0 < a) (ha2 : a < c2 α) :
     exact hadd
 
 /-- **Theorem 2 (Strong-Force Lagrange-Jacobi Upper Bound for `α ≥ 2`, All `N ≥ 2`):**
-    Over ANY `OrderedField`, whenever `2 ≤ a` and `0 ≤ U`, `4H + (2 - a)U ≤ 4H`. -/
+    Over ANY `OrderedField`, whenever `2 ≤ a` and `0 ≤ U`, `4H + 2(2 - a)U ≤ 4H`. -/
 theorem strong_force_lagrange_jacobi_bound {H U a : α} (ha : c2 α ≤ a) (hU : 0 ≤ U) :
-    c4 α * H + (c2 α - a) * U ≤ c4 α * H := by
+    c4 α * H + c2 α * ((c2 α - a) * U) ≤ c4 α * H := by
   have hneg : c2 α - a ≤ 0 := by
     have h := OrderedCommRing.add_le_add_right ha (-a)
     rw [CommRing.add_neg, ← CommRing.sub_eq_add_neg] at h
     exact h
-  have hprod : (c2 α - a) * U ≤ 0 := by
+  have hprod : c2 α * ((c2 α - a) * U) ≤ 0 := by
     have h1 := OrderedCommRing.mul_nonneg (OrderedCommRing.neg_nonneg_of_nonpos hneg) hU
-    rw [CommRing.neg_mul] at h1
-    have h2 := OrderedCommRing.neg_le_neg h1
-    rw [CommRing.neg_neg, CommRing.neg_zero] at h2
-    exact h2
+    have h2 := OrderedCommRing.mul_nonneg (OrderedCommRing.le_of_lt zero_lt_c2) h1
+    rw [CommRing.neg_mul, CommRing.mul_neg] at h2
+    have h3 := OrderedCommRing.neg_le_neg h2
+    rw [CommRing.neg_neg, CommRing.neg_zero] at h3
+    exact h3
   have hadd := OrderedCommRing.add_le_add_left hprod (c4 α * H)
   rw [CommRing.add_zero] at hadd
   exact hadd
