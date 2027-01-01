@@ -171,4 +171,13 @@ namespace NBody.Statements
 #check @NBody.strong_regime_and_binary_integrability
 #check @NBody.superhyperbolic_exponents_Q
 
+-- Paper 13, Theorems 1–2: Spatial Power-Law 5-Body High-Speed Volume Decay & Global Completeness
+#check @NBody.fiveBody_cubic_deriv_pos
+#check @NBody.fiveBody_effective_potential_convexity
+#check @NBody.fiveBody_single_pair_and_internal_decay
+#check @NBody.fiveBody_regime4_pos_iff
+#check @NBody.fiveBody_cubic_root_bracket_Q
+#check @NBody.fiveBody_newtonian_recovery_Q
+#check @NBody.fiveBody_supernewtonian_witness_Q
+
 end NBody.Statements

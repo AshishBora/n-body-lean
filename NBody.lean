@@ -23,3 +23,4 @@ import NBody.BoundaryLogFlux
 import NBody.FiveBodyComputation
 import NBody.PowerLawCompleteness
 import NBody.PowerLawSuperhyperbolic
+import NBody.PowerLawFiveBody
