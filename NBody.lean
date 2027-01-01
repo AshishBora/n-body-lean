@@ -13,3 +13,5 @@ import NBody.CocycleBootstrap
 import NBody.SensitivityBarrier
 import NBody.SymplecticMinsky
 import NBody.PrecisionVolumeBarrier
+import NBody.RobustUnboundedMinsky
+import NBody.ShiftOracleBarrier

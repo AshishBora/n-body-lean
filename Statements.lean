@@ -97,4 +97,16 @@ namespace NBody.Statements
 #check @NBody.liouville_volume_obstruction
 #check @NBody.liouville_finite_capacity
 
+-- Paper 5, Theorems 1–2: Zero-Lyapunov Noise-Robust Unbounded Symplectic Minsky Universality
+#check @NBody.qLtHalf_zero_add
+#check @NBody.qLtHalf_succ_add
+#check @NBody.robustStep_tracks_minsky
+#check @NBody.robustRun_tracks_minsky
+#check @NBody.robust_orbit_diameter_lower_bound
+
+-- Paper 5, Theorems 3–4: Sitnikov Shift-Oracle Barrier & Lipschitz Branching Barrier
+#check @NBody.sitnikov_shift_realizes_minsky_trace
+#check @NBody.sitnikov_cylinder_branching_barrier
+#check @NBody.lipschitz_branching_barrier
+
 end NBody.Statements
