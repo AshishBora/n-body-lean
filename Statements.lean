@@ -109,4 +109,19 @@ namespace NBody.Statements
 #check @NBody.sitnikov_cylinder_branching_barrier
 #check @NBody.lipschitz_branching_barrier
 
+-- Paper 6, Theorems 1–3: Convex 4-Body Uniqueness & Symmetry Rigidity (ACS Prob. 9 & 11–13)
+#check @NBody.dziobek_mass_ratio_identity
+#check @NBody.dziobek_kite_symmetry_rigidity
+#check @NBody.rhombus_mass_ratio_exact
+#check @NBody.rhombus_ratio_strict_mono
+#check @NBody.rhombus_equal_mass_implies_square
+
+-- Paper 7, Theorems 1–3: Analytic Zero-Test, Symplectic Error-Correction & Kepler Energy Barriers
+#check @NBody.evalPoly_factor
+#check @NBody.poly_zero_of_many_roots
+#check @NBody.poly_zero_test_impossible
+#check @NBody.symplectic_no_uniform_contraction
+#check @NBody.kepler_energy_gap_identity
+#check @NBody.kepler_energy_noise_depth_limit
+
 end NBody.Statements
