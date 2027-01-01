@@ -19,3 +19,5 @@ import NBody.ConvexUniqueness
 import NBody.AnalyticKeplerBarrier
 import NBody.PowerLawFlux
 import NBody.OpenSetFluxBarrier
+import NBody.BoundaryLogFlux
+import NBody.FiveBodyComputation

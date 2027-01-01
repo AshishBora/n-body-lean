@@ -139,4 +139,19 @@ namespace NBody.Statements
 #check @NBody.geometric_loss_positive_survival
 #check @NBody.subcritical_flux_below_any_threshold
 
+-- Paper 10, Theorems 1–6: Critical Boundary Fluxes, Logarithmic Phase Transitions & Five-Body Superhyperbolic Computation
+#check @NBody.boundary_V_exponent_cancel
+#check @NBody.superhyperbolic_time_exponent_cancel
+#check @NBody.explosive_time_exponent_cancel
+#check @NBody.boundary_flight_ratio_exp_pos
+#check @NBody.telescoping_sum_Q
+#check @NBody.borel_cantelli_invSq_tail_Q
+#check @NBody.critical_log_exponents_Q
+#check @NBody.growing_flux_iff
+#check @NBody.finite_time_window_iff
+#check @NBody.superhyperbolic_window_exists
+#check @NBody.halting_prob_sandwich_Q
+#check @NBody.no_computable_modulus_for_noncomputable_limit
+#check @NBody.five_vs_six_body_witnesses_Q
+
 end NBody.Statements
