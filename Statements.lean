@@ -47,4 +47,21 @@ namespace NBody.Statements
 #check @NBody.quadratic_bootstrap
 #check @NBody.precision_collapse_bits
 
+-- Paper 2, Theorem 1: Dziobek Linear-λ Elimination & 3×3 Compatibility Determinant
+#check @NBody.pair_prod_expand
+#check @NBody.pair_prod_sub
+#check @NBody.dziobek_compat_det_zero_of_exists_lam
+#check @NBody.dziobek_product_invariants
+#check @NBody.dziobek_lambda_from_det
+
+-- Paper 2, Theorem 2: Universal Signed-Vorticity Realizability vs. Positive-Mass Separation
+#check @NBody.triangle_product_cocycle
+#check @NBody.vorticity_squares_reconstruct
+#check @NBody.positive_mass_convex_separation
+
+-- Paper 2, Theorem 3: α-Invariant Rhombus Dichotomy & Mixed-Sign 4-Vortex Crystals
+#check @NBody.rhombus_dziobek_det_zero
+#check @NBody.rhombus_vortex_exact_match
+#check @NBody.rhombus_outside_window_signs
+
 end NBody.Statements

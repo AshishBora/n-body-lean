@@ -5,3 +5,6 @@ import NBody.RationalObstruction
 import NBody.SanovFreeGroup
 import NBody.PositiveWordTQBF
 import NBody.QuadraticBootstrap
+import NBody.Dziobek
+import NBody.InverseRealizability
+import NBody.RhombusDichotomy
