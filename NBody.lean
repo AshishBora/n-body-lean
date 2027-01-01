@@ -11,3 +11,5 @@ import NBody.RhombusDichotomy
 import NBody.VariableGronwall
 import NBody.CocycleBootstrap
 import NBody.SensitivityBarrier
+import NBody.SymplecticMinsky
+import NBody.PrecisionVolumeBarrier

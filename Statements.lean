@@ -81,4 +81,20 @@ namespace NBody.Statements
 #check @NBody.hyperbolic_cocycle_exp_lower_bound
 #check @NBody.hyperbolic_precision_expspace_barrier
 
+-- Paper 4, Theorem 1: Exact 4D Symplectic Minsky 2-Counter Universality
+#check @NBody.invPow2Q_mul_pow2Q
+#check @NBody.qGtThreeFourths_invPow2Q_zero
+#check @NBody.qGtThreeFourths_invPow2Q_succ
+#check @NBody.symplectic_branch_det_one
+#check @NBody.sympStep_simulates_minsky
+#check @NBody.sympRun_simulates_minsky
+
+-- Paper 4, Theorems 2–4: Precision-Depletion, Finite-Grid Periodicity, and Liouville Volume Barriers
+#check @NBody.dyadic_counter_gap
+#check @NBody.symplectic_momentum_amplification
+#check @NBody.fixed_precision_depth_limit
+#check @NBody.finite_grid_ultimate_periodicity
+#check @NBody.liouville_volume_obstruction
+#check @NBody.liouville_finite_capacity
+
 end NBody.Statements
