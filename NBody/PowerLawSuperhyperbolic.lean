@@ -173,7 +173,6 @@ theorem strong_middle_flux_exponent_identity (a : α) :
   calc -c5 α * (c2 α * a⁻¹) + c5 α + -(c2 α * a⁻¹)
       = (-c5 α * (c2 α * a⁻¹) + -(c2 α * a⁻¹)) + c5 α := by ac_rfl
     _ = -(c12 α * a⁻¹) + c5 α := by rw [hsum]
-    _ = c5 α + -(c12 α * a⁻¹) := CommRing.add_comm _ _
 
 /-- **Theorem 1(d) (Torque Integrability & Weak-Regime Summability on `α ∈ (3/4, 1)`):**
     Whenever `3 < 4a` (i.e., `α > 3/4`):
@@ -209,15 +208,24 @@ theorem weak_regime_summability {a : α} (ha : 0 < a) (h34 : c3 α < c4 α * a) 
     exact hadd
   -- 48 = 16 * 3 < 49 = 7 * 7
   have h48_lt_49 : c4 α * c4 α * c3 α < (c3 α + c4 α) * (c3 α + c4 α) := by
-    have h49 : (c3 α + c4 α) * (c3 α + c4 α) = c4 α * c4 α * c3 α + 1 := by
-      have h31 : c4 α = c3 α + 1 := rfl
+    have h9 : c3 α * c3 α = c4 α * c2 α + 1 := by
       unfold c4 c3 c2
       rw [CommRing.left_distrib, CommRing.right_distrib, CommRing.right_distrib,
-          CommRing.left_distrib, CommRing.left_distrib, CommRing.left_distrib,
-          CommRing.right_distrib, CommRing.right_distrib, CommRing.right_distrib,
-          CommRing.right_distrib, CommRing.right_distrib, CommRing.right_distrib,
+          CommRing.left_distrib, CommRing.left_distrib, CommRing.right_distrib,
           CommRing.mul_one, CommRing.one_mul]
       ac_rfl
+    have h12_eq : c4 α * c3 α = c2 α + c3 α + c3 α + c4 α := by
+      unfold c4 c3 c2
+      rw [CommRing.left_distrib, CommRing.left_distrib, CommRing.mul_one]; ac_rfl
+    have h49 : (c3 α + c4 α) * (c3 α + c4 α) = c4 α * c4 α * c3 α + 1 := by
+      rw [CommRing.left_distrib, CommRing.right_distrib, CommRing.right_distrib, h9]
+      calc c4 α * c2 α + 1 + c4 α * c3 α + (c3 α * c4 α + c4 α * c4 α)
+          = c4 α * (c2 α + c3 α + c3 α + c4 α) + 1 := by
+            rw [CommRing.left_distrib, CommRing.left_distrib, CommRing.left_distrib,
+                CommRing.mul_comm (c3 α) (c4 α)]
+            ac_rfl
+        _ = c4 α * (c4 α * c3 α) + 1 := by rw [← h12_eq]
+        _ = c4 α * c4 α * c3 α + 1 := by rw [CommRing.mul_assoc]
     rw [h49]
     have h := OrderedCommRing.add_lt_add_left zero_lt_one_sh (c4 α * c4 α * c3 α)
     rw [CommRing.add_zero] at h
@@ -226,10 +234,10 @@ theorem weak_regime_summability {a : α} (ha : 0 < a) (h34 : c3 α < c4 α * a) 
     OrderedCommRing.lt_of_le_of_lt (OrderedCommRing.le_of_lt h48_lt_49) hsq
   have hfactor : (c4 α * a + c4 α) * (c4 α * a + c4 α) =
                  c4 α * c4 α * (a * a + c2 α * a) + c4 α * c4 α := by
-    rw [CommRing.left_distrib, CommRing.right_distrib, CommRing.right_distrib,
+    have h2a : c2 α * a = a + a := by
+      unfold c2; rw [CommRing.right_distrib, CommRing.one_mul]
+    rw [h2a, CommRing.left_distrib, CommRing.right_distrib, CommRing.right_distrib,
         CommRing.left_distrib, CommRing.left_distrib]
-    unfold c2
-    rw [CommRing.right_distrib, CommRing.one_mul, CommRing.left_distrib]
     ac_rfl
   have h3_eq : c4 α * c4 α * c3 α = c4 α * c4 α * c2 α + c4 α * c4 α := by
     change c4 α * c4 α * (c2 α + 1) = c4 α * c4 α * c2 α + c4 α * c4 α
