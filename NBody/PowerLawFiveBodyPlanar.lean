@@ -175,7 +175,6 @@ theorem planarFiveBody_cubic_deriv_pos (a : α) :
     have ht1 : c41 α * (c3 α * c41 α * (a * a)) = c3 α * (c41 α * c41 α * (a * a)) := by ac_rfl
     have ht2 : c41 α * (c3 α * (c12 α + c12 α) * a) = c3 α * (c41 α * (c12 α + c12 α) * a) := by ac_rfl
     rw [ht1, ht2]
-    ac_rfl
   refine ⟨hid, ?_⟩
   -- Prove 41 * 28 - 3 * 12^2 > 0 via 41 > 36 = 3 * 12 and 28 > 12!
   have hconst : 0 < c41 α * c28 α - c3 α * (c12 α * c12 α) := by
