@@ -180,4 +180,12 @@ namespace NBody.Statements
 #check @NBody.fiveBody_newtonian_recovery_Q
 #check @NBody.fiveBody_supernewtonian_witness_Q
 
+-- Paper 14, Theorems 1–6: Planar Power-Law 5-Body Polynomial High-Speed Volume Decay & Global Completeness
+#check @NBody.planarFiveBody_cubic_deriv_pos
+#check @NBody.planarFiveBody_single_pair_and_internal_decay
+#check @NBody.planarFiveBody_regime4_pos_iff
+#check @NBody.planarFiveBody_cubic_root_bracket_Q
+#check @NBody.planarFiveBody_exact_exponents_Q
+#check @NBody.planarFiveBody_interior_witness_Q
+
 end NBody.Statements
