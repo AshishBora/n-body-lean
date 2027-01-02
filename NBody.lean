@@ -26,3 +26,4 @@ import NBody.PowerLawSuperhyperbolic
 import NBody.PowerLawFiveBody
 import NBody.PowerLawFiveBodyPlanar
 import NBody.PowerLawPlanarSuperhyperbolic
+import NBody.PowerLawGeneralNBody

@@ -194,4 +194,10 @@ namespace NBody.Statements
 #check @NBody.mcGehee_exact_exponents
 #check @NBody.planar_superhyperbolic_witnesses_Q
 
+-- Paper 16, Theorems 1–4: General Power-Law N-Body Polynomial Decay & Global Completeness
+#check @NBody.general_nbody_balance_cancellation
+#check @NBody.general_nbody_theta_pos
+#check @NBody.general_nbody_below_explosion_frontier
+#check @NBody.general_nbody_witnesses_Q
+
 end NBody.Statements
