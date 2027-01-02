@@ -25,3 +25,4 @@ import NBody.PowerLawCompleteness
 import NBody.PowerLawSuperhyperbolic
 import NBody.PowerLawFiveBody
 import NBody.PowerLawFiveBodyPlanar
+import NBody.PowerLawPlanarSuperhyperbolic

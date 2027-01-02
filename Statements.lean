@@ -188,4 +188,10 @@ namespace NBody.Statements
 #check @NBody.planarFiveBody_exact_exponents_Q
 #check @NBody.planarFiveBody_interior_witness_Q
 
+-- Paper 15, Theorems 1–4: Planar Regularizable 4-Body Superhyperbolic Exclusion & Delay Integrability
+#check @NBody.bohlin_singularity_cancel
+#check @NBody.planar_superhyperbolic_summability
+#check @NBody.mcGehee_exact_exponents
+#check @NBody.planar_superhyperbolic_witnesses_Q
+
 end NBody.Statements
